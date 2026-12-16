@@ -1,0 +1,27 @@
+{
+  "name": "kleos",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sealed, post-quantum memory for AI agents: MCP server and SDK",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "mcp": "node packages/mcp/server.mjs",
+    "example": "node examples/quickstart.mjs"
+  },
+  "dependencies": {
+    "@huggingface/tokenizers": "0.2.0",
+    "@noble/ciphers": "^2.0.1",
+    "@noble/curves": "^2.5.0",
+    "@noble/hashes": "^2.0.1",
+    "@noble/post-quantum": "^0.5.2",
+    "ethers": "^6.13.4",
+    "onnxruntime-web": "1.31.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
